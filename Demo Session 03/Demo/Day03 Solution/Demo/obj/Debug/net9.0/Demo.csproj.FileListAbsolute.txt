@@ -1,0 +1,32 @@
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.exe
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.deps.json
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.runtimeconfig.json
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.dll
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.pdb
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.AssemblyInfoInputs.cache
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.AssemblyInfo.cs
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.csproj.CoreCompileInputs.cache
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.dll
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\refint\Demo.dll
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.pdb
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.genruntimeconfig.cache
+D:\Cycle 43 .Net\Group 06\OOP\Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\ref\Demo.dll
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.exe
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.deps.json
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.runtimeconfig.json
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.dll
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Demo.pdb
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Common.dll
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\bin\Debug\net9.0\Common.pdb
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.csproj.AssemblyReference.cache
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.AssemblyInfoInputs.cache
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.AssemblyInfo.cs
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.csproj.CoreCompileInputs.cache
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.csproj.Up2Date
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.dll
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\refint\Demo.dll
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.pdb
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\Demo.genruntimeconfig.cache
+C:\Users\AL-Ahram\Downloads\Demo Session 03\Demo\Day03 Solution\Demo\obj\Debug\net9.0\ref\Demo.dll

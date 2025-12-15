@@ -1,0 +1,11 @@
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\bin\Debug\net9.0\Common.deps.json
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\bin\Debug\net9.0\Common.dll
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\bin\Debug\net9.0\Common.pdb
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\obj\Debug\net9.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\obj\Debug\net9.0\Common.AssemblyInfoInputs.cache
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\obj\Debug\net9.0\Common.AssemblyInfo.cs
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\obj\Debug\net9.0\Common.csproj.CoreCompileInputs.cache
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\obj\Debug\net9.0\Common.dll
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\obj\Debug\net9.0\refint\Common.dll
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\obj\Debug\net9.0\Common.pdb
+D:\Cycle 43 .Net\Group 06\OOP\Session 01\Day 01 Solution\Day01 Solution\Common\obj\Debug\net9.0\ref\Common.dll

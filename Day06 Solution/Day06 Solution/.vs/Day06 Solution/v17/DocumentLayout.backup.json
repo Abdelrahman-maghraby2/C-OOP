@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Cycle 43 .Net\\Group 06\\OOP\\Session 06\\Day06 Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8277F1-D3FE-4228-AB01-81CB5733F431}|Demo\\Demo.csproj|d:\\cycle 43 .net\\group 06\\oop\\session 06\\day06 solution\\demo\\partial\\employee.methods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8277F1-D3FE-4228-AB01-81CB5733F431}|Demo\\Demo.csproj|solutionrelative:demo\\partial\\employee.methods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8277F1-D3FE-4228-AB01-81CB5733F431}|Demo\\Demo.csproj|d:\\cycle 43 .net\\group 06\\oop\\session 06\\day06 solution\\demo\\partial\\employee.data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8277F1-D3FE-4228-AB01-81CB5733F431}|Demo\\Demo.csproj|solutionrelative:demo\\partial\\employee.data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8277F1-D3FE-4228-AB01-81CB5733F431}|Demo\\Demo.csproj|d:\\cycle 43 .net\\group 06\\oop\\session 06\\day06 solution\\demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8277F1-D3FE-4228-AB01-81CB5733F431}|Demo\\Demo.csproj|solutionrelative:demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.Methods.cs",
+              "DocumentMoniker": "D:\\Cycle 43 .Net\\Group 06\\OOP\\Session 06\\Day06 Solution\\Demo\\Partial\\Employee.Methods.cs",
+              "RelativeDocumentMoniker": "Demo\\Partial\\Employee.Methods.cs",
+              "ToolTip": "D:\\Cycle 43 .Net\\Group 06\\OOP\\Session 06\\Day06 Solution\\Demo\\Partial\\Employee.Methods.cs*",
+              "RelativeToolTip": "Demo\\Partial\\Employee.Methods.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T15:35:33.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.Data.cs",
+              "DocumentMoniker": "D:\\Cycle 43 .Net\\Group 06\\OOP\\Session 06\\Day06 Solution\\Demo\\Partial\\Employee.Data.cs",
+              "RelativeDocumentMoniker": "Demo\\Partial\\Employee.Data.cs",
+              "ToolTip": "D:\\Cycle 43 .Net\\Group 06\\OOP\\Session 06\\Day06 Solution\\Demo\\Partial\\Employee.Data.cs",
+              "RelativeToolTip": "Demo\\Partial\\Employee.Data.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T15:32:29.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Cycle 43 .Net\\Group 06\\OOP\\Session 06\\Day06 Solution\\Demo\\Program.cs",
+              "RelativeDocumentMoniker": "Demo\\Program.cs",
+              "ToolTip": "D:\\Cycle 43 .Net\\Group 06\\OOP\\Session 06\\Day06 Solution\\Demo\\Program.cs",
+              "RelativeToolTip": "Demo\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T10:53:04.522Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
